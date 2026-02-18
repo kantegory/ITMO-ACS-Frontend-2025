@@ -1,0 +1,93 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Мария",
+      "email": "madison@mail.com",
+      "password": "123456",
+      "savedRecipes": [],
+      "subscriptions": []
+    },
+    {
+      "id": "bed0",
+      "name": "lisa",
+      "email": "lisa@gmail.com",
+      "password": "123",
+      "savedRecipes": [
+        "53254",
+        "53323"
+      ],
+      "subscriptions": [
+        "Мехмет Йылмаз",
+        "Хосе Мартинес",
+        "Ольга Коваленко"
+      ]
+    },
+    {
+      "id": "bf1e",
+      "name": "lera",
+      "email": "valr@gmail.com",
+      "password": "124",
+      "savedRecipes": [
+        "53086",
+        "52977"
+      ],
+      "subscriptions": [
+        "Шеф Uruguayan",
+        "Турецкий шеф",
+        "Украинский шеф"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "recipeId": "52772",
+      "author": "Анна",
+      "text": "Отличный рецепт, спасибо!",
+      "date": "17.02.2026"
+    },
+    {
+      "id": "2",
+      "recipeId": "52772",
+      "author": "Петр",
+      "text": "Очень вкусно получилось",
+      "date": "17.02.2026"
+    },
+    {
+      "id": "3",
+      "recipeId": "52959",
+      "author": "Елена",
+      "text": "Обязательно попробую",
+      "date": "17.02.2026"
+    },
+    {
+      "id": "ce89",
+      "recipeId": "53322",
+      "author": "lisa",
+      "text": "1",
+      "date": "17.02.2026"
+    },
+    {
+      "id": "f590",
+      "recipeId": "53086",
+      "author": "lisa",
+      "text": "lol",
+      "date": "17.02.2026"
+    },
+    {
+      "id": "b2b7",
+      "recipeId": "53311",
+      "author": "lisa",
+      "text": "haha",
+      "date": "17.02.2026"
+    },
+    {
+      "id": "eb66",
+      "recipeId": "53256",
+      "author": "lera",
+      "text": "0",
+      "date": "18.02.2026"
+    }
+  ]
+}
