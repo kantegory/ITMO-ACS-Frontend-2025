@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рецепт</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">🍳 Рецепты</a>
+        <div>
+            <a href="profile.html" class="btn btn-outline-custom btn-sm">Личный кабинет</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-4">
+    <div class="row">
+        <div class="col-md-8">
+            
+            <img src="" class="img-fluid rounded-4 mb-3" id="recipeImage" alt="" style="width: 100%; height: 400px; object-fit: cover;">
+            
+            
+            <h2 id="recipeTitle">Загрузка...</h2>
+            
+            <h5 class="mt-4">Ингредиенты</h5>
+            <ul id="ingredientsList" class="list-unstyled">
+                
+            </ul>
+            
+            <h5 class="mt-4">Пошаговый рецепт</h5>
+            <div id="recipeInstructions" class="mb-4"></div>
+            
+            <div class="ratio ratio-16x9 my-3" id="videoContainer">
+                
+            </div>
+            
+            <div class="comment-section mt-4">
+                <h5>Комментарии</h5>
+                <div id="commentsContainer">
+                    
+                </div>
+                
+                <div class="input-group mt-3">
+                    <input type="text" class="form-control" id="commentInput" placeholder="Ваш комментарий...">
+                    <button class="btn btn-custom" onclick="addComment()">Отправить</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="filter-sidebar">
+                <h5>Автор</h5>
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <img src="images/avatar.jpg" class="avatar-small" alt="Аватар автора">
+                    <span id="authorName"></span>
+                    <button class="subscribe-btn" id="subscribeAuthorBtn" onclick="toggleSubscribe(this.dataset.author)" data-author="">+ Подписаться</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

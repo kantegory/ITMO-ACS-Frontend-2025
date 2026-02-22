@@ -1,0 +1,128 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Мария",
+      "email": "madison@mail.com",
+      "password": "123456",
+      "savedRecipes": [],
+      "subscriptions": []
+    },
+    {
+      "id": "bed0",
+      "name": "lisa",
+      "email": "lisa@gmail.com",
+      "password": "123",
+      "savedRecipes": [
+        "53086",
+        "52977"
+      ],
+      "subscriptions": [
+        "Мехмет Йылмаз",
+        "Хосе Мартинес",
+        "Ольга Коваленко"
+      ]
+    },
+    {
+      "id": "bf1e",
+      "name": "lera",
+      "email": "valr@gmail.com",
+      "password": "124",
+      "savedRecipes": [
+        "53086",
+        "52977",
+        "52940"
+      ],
+      "subscriptions": [
+        "Ли Вэй",
+        "Пьер Дюпон",
+        "Апичай Сомчай",
+        "Никос Пападопулос"
+      ]
+    },
+    {
+      "id": "c462",
+      "name": "elizaveta",
+      "email": "eliz@gmail.com",
+      "password": "345",
+      "savedRecipes": [
+        "52831",
+        "52893",
+        "52776",
+        "52992",
+        "52772"
+      ],
+      "subscriptions": [
+        "Пьер Дюпон",
+        "Хосе Мартинес",
+        "Марио Росси",
+        "Радж Кумар"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "recipeId": "52772",
+      "author": "Анна",
+      "text": "Отличный рецепт, спасибо!",
+      "date": "17.02.2026"
+    },
+    {
+      "id": "2",
+      "recipeId": "52772",
+      "author": "Петр",
+      "text": "Очень вкусно получилось",
+      "date": "17.02.2026"
+    },
+    {
+      "id": "3",
+      "recipeId": "52959",
+      "author": "Елена",
+      "text": "Обязательно попробую",
+      "date": "17.02.2026"
+    },
+    {
+      "id": "ce89",
+      "recipeId": "53086",
+      "author": "lisa",
+      "text": "Отличный рецепт!",
+      "date": "17.02.2026"
+    },
+    {
+      "id": "f590",
+      "recipeId": "53086",
+      "author": "lisa",
+      "text": "Приготовила, очень вкусно",
+      "date": "17.02.2026"
+    },
+    {
+      "id": "eb66",
+      "recipeId": "52977",
+      "author": "lera",
+      "text": "Простой и вкусный салат",
+      "date": "18.02.2026"
+    },
+    {
+      "id": "9866",
+      "recipeId": "53013",
+      "author": "lera",
+      "text": "Классный бургер!",
+      "date": "22.02.2026"
+    },
+    {
+      "id": "bf13",
+      "recipeId": "52804",
+      "author": "elizaveta",
+      "text": "9",
+      "date": "22.02.2026"
+    },
+    {
+      "id": "e965",
+      "recipeId": "52776",
+      "author": "elizaveta",
+      "text": "окак",
+      "date": "22.02.2026"
+    }
+  ]
+}
