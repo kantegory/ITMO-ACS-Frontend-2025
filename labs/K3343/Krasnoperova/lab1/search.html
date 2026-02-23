@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поиск рецептов</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar" style="background-color: #f8f3ed;">
+        <div class="container">
+            <a class="navbar-brand fw-semibold" href="#" style="color: #5a4a3a;">🍴 Рецепты</a>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h4 style="color: #5a4a3a;">Найти рецепт</h4>
+        <div class="row">
+            <div class="col-md-3">
+                <div class="card border-0 shadow-sm rounded-4 p-3">
+                    <h6>Фильтры</h6>
+                    <label class="form-label">Тип блюда</label>
+                    <select class="form-select mb-2 rounded-pill">
+                        <option>Завтрак</option>
+                        <option>Обед</option>
+                        <option>Ужин</option>
+                    </select>
+                    <label class="form-label">Сложность</label>
+                    <select class="form-select mb-2 rounded-pill">
+                        <option>Легко</option>
+                        <option>Средне</option>
+                        <option>Сложно</option>
+                    </select>
+                    <label class="form-label">Ингредиент</label>
+                    <input type="text" class="form-control rounded-pill" placeholder="курица, томаты...">
+                    <button class="btn mt-3 w-100 rounded-pill" style="background-color: #b7a89b; color: white;">Применить</button>
+                </div>
+            </div>
+            <div class="col-md-9">
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="card border-0 shadow-sm rounded-4 p-2">
+                            <img src="https://via.placeholder.com/300x200" class="card-img-top rounded-4">
+                            <div class="card-body">
+                                <h6 class="card-title">Куриный суп</h6>
+                                <span class="badge bg-light text-dark">легко</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="card border-0 shadow-sm rounded-4 p-2">
+                            <img src="https://via.placeholder.com/300x200" class="card-img-top rounded-4">
+                            <div class="card-body">
+                                <h6 class="card-title">Борщ</h6>
+                                <span class="badge bg-light text-dark">средне</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

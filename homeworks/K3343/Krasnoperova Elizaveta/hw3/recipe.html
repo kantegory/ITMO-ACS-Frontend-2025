@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рецепт | Рецепты</title>
+    <meta name="description" content="Пошаговый рецепт с ингредиентами и видео">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main-content" class="visually-hidden-focusable">Перейти к основному содержанию</a>
+
+    <header>
+        <nav class="navbar navbar-expand-lg" aria-label="Главная навигация">
+            <div class="container">
+                <a class="navbar-brand" href="index.html" aria-label="Рецепты, главная страница">
+                    <span aria-hidden="true">🍳</span> Рецепты
+                </a>
+                
+                <div class="d-flex align-items-center gap-3">
+                   
+                    <div class="theme-switch">
+                        <button class="theme-toggle-btn" id="themeToggle" aria-label="Переключить тему">
+                            <i class="bi bi-sun-fill" id="themeIcon"></i>
+                            <span id="themeText">Светлая</span>
+                        </button>
+                    </div>
+                    
+                    <a href="profile.html" class="btn btn-outline-custom btn-sm" aria-label="Перейти в личный кабинет">
+                        Личный кабинет
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+       
+        <div class="container my-4">
+            <div class="row">
+                <div class="col-md-8">
+                    <article>
+                        <img src="" class="img-fluid rounded-4 mb-3" id="recipeImage" 
+                             alt="" 
+                             style="width: 100%; height: 400px; object-fit: cover;">
+                        <h1 id="recipeTitle">Загрузка...</h1>
+                        
+                        <section aria-labelledby="ingredients-heading">
+                            <h2 id="ingredients-heading" class="h5 mt-4">Ингредиенты</h2>
+                            <ul id="ingredientsList" class="list-unstyled" aria-label="Список ингредиентов">
+                                
+                            </ul>
+                        </section>
+                        
+                        <section aria-labelledby="instructions-heading">
+                            <h2 id="instructions-heading" class="h5 mt-4">Пошаговый рецепт</h2>
+                            <div id="recipeInstructions" class="mb-4"></div>
+                        </section>
+                        
+                        <div id="recipeVideo" class="my-3" aria-label="Видео рецепта"></div>
+                        
+                        <section aria-labelledby="comments-heading" class="comment-section mt-5">
+                            <h2 id="comments-heading" class="h5">Комментарии</h2>
+                            <div id="commentsContainer" class="mb-3" role="list" aria-label="Список комментариев">
+                                
+                            </div>
+                            
+                            <div class="input-group mt-3">
+                                <label for="commentInput" class="visually-hidden">Текст комментария</label>
+                                <input type="text" class="form-control" id="commentInput" 
+                                       placeholder="Ваш комментарий..."
+                                       aria-label="Введите комментарий">
+                                <button class="btn btn-custom" type="button" id="sendCommentBtn"
+                                        aria-label="Отправить комментарий">
+                                    Отправить
+                                </button>
+                            </div>
+                        </section>
+                    </article>
+                </div>
+                
+                <div class="col-md-4">
+                    <aside class="filter-sidebar" aria-label="Информация об авторе">
+                        <h2 class="h5">Автор</h2>
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <img src="images/avatar.jpg" class="avatar-small" alt="">
+                            <span id="authorName"></span>
+                            <button class="subscribe-btn" id="subscribeAuthorBtn" 
+                                    aria-label="Подписаться на автора">
+                                + Подписаться
+                            </button>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="container text-center py-4">
+        <p>&copy; 2026 Рецепты. Все права защищены.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+</html>
