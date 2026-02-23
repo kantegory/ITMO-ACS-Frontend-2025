@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Александра Стукалова",
+      "email": "s.stukalova@example.com",
+      "password": "123456"
+    },
+    {
+      "id": 1771368374853,
+      "name": "Александра Стукалова",
+      "email": "aleksandra.stuckalowa@yandex.ru",
+      "password": "123"
+    }
+  ],
+  "workouts": [
+    {
+      "id": 1,
+      "title": "Утренняя йога для начинающих",
+      "type": "Йога",
+      "level": "Начинающий",
+      "duration": 30,
+      "calories": 150,
+      "description": "Мягкая практика для пробуждения тела и ума.",
+      "image": "yoga.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Интенсивное кардио",
+      "type": "Кардио",
+      "level": "Средний",
+      "duration": 45,
+      "calories": 320,
+      "description": "Жиросжигающая тренировка с высоким темпом.",
+      "image": "cardio.jpg"
+    }
+  ],
+  "blog": [
+    {
+      "id": 1,
+      "title": "5 простых ПП-завтраков",
+      "category": "Питание",
+      "readingTime": 15,
+      "image": "blog-breakfast.jpg",
+      "description": "Быстрые и полезные рецепты для идеального начала дня."
+    },
+    {
+      "id": 2,
+      "title": "Сколько воды нужно пить?",
+      "category": "Здоровье",
+      "readingTime": 5,
+      "image": "blog-water.jpg",
+      "description": "Разбираемся в нормах и мифах о водном балансе."
+    },
+    {
+      "id": 3,
+      "title": "Кардио для начинающих",
+      "category": "Тренировки",
+      "readingTime": 7,
+      "image": "blog-cardio.jpg",
+      "description": "Как начать бегать и не бросить через неделю."
+    }
+  ]
+}
