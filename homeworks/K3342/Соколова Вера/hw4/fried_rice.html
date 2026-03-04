@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="страница рецепта жареного риса">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>жареный рис - рецептуар</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="main_page.html"  style="background-color: salmon; padding: 10px; color: white;border-radius: 50%;">рецептуар</a>
+            <div class="d-flex align-items-center">
+                <a class="nav-link me-3" href="profile.html">
+                    <svg class="icon"><use href="images\sprite.svg#icon-user"></use></svg>
+                    личный кабинет
+                </a>
+                <button id="themeToggle" class="btn btn-outline-secondary">
+                    <svg class="icon" id="themeIconSvg">
+                        <use href="images\sprite.svg#icon-moon"></use>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="d-flex justify-content-between align-items-center" style="padding: 2% 5% 0; gap: 10px;">
+            <li class="list-group-item d-flex justify-content-left align-items-center" style="padding: 2% 5% 2%; gap: 10px">
+                жареный рис
+                <span class="badge" style="background-color: rgb(244, 103, 56);">сложность: надо постараться</span>
+            </li>
+            <button id="likeButton" class="btn btn-outline-danger">
+                <i class="far fa-heart"></i> <!-- Пустое сердце по умолчанию -->
+            </button>
+        </div> 
+        
+            <div class="container-ingr" style="display: flex; flex-wrap: wrap; padding: 5%; gap: 20px;">
+            <img src="images/fried_rice.png" style="width: 20rem; border-radius: 8%;">
+            <div class="card-body">
+                <ul class="list-group" style="display: flex; flex-direction: column;">
+                <li class="list-group-item d-flex justify-content-between align-items-center" style=" border-bottom-style: dotted;">
+                    рис длиннозерный
+                    <span class="badge" style="background-color: rgb(244, 103, 56);">60 гр</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center" style=" border-bottom-style: dotted;">
+                    морковь
+                    <span class="badge">33 гр</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center" style=" border-bottom-style: dotted;">
+                    сливочное масло
+                    <span class="badge">7 гр</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center" style=" border-bottom-style: dotted;">
+                    куркума
+                    <span class="badge">щепотка</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center" style=" border-bottom-style: dotted;">
+                    молотый имбирь
+                    <span class="badge">щепотка</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center" style=" border-bottom-style: dotted;">
+                    вода
+                    <span class="badge">133 мл</span>
+                </li>
+                </ul>
+            </div>
+        </div>
+        
+    <div class="container-recipe" style="padding: 5%;">
+        <h1>рецепт</h1>
+        <p>шаг 1: В разогретую сковороду растопить масло. Всыпать рис. Обжарить его, часто помешивая, около 4-5 минут до золотистого цвета.</p>
+        <p>шаг 2: Нарезать морковь соломкой и добавить в сковороду. Жарить вместе 3-4 минуты.</p>
+        <p>шаг 3: Всыпать в сковороду соль и специи. Перемешать и влить воду.</p>
+        <p>шаг 4: Уменьшить огонь до слабого и накрыть крышкой. Тушить рис до впитывания воды. Снять сковороду с огня и дать постоять под крышкой еще 10 минут.</p>
+        
+    </div>
+
+    </main>
+    <script src="api.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const likeButton = document.getElementById('likeButton');
+            const recId = "rec2";
+
+            let cu = JSON.parse(localStorage.getItem('currentUser'));
+            let likedRecipes = cu.favourites;
+
+            let users = JSON.parse(localStorage.getItem('users')).filter(user => user.email !== cu.email);
+
+            function updateLikeIcon() {
+                const isLiked = likedRecipes.includes(recId);
+                const icon = likeButton.querySelector('i');
+                if (isLiked) {
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                } else {
+                    icon.classList.remove('fas');
+                    icon.classList.add('far');
+                }
+            }
+
+            async function toggleLike(recipeId) {
+                try {
+                    let localUser = JSON.parse(localStorage.getItem('currentUser'));
+                    const res = await fetch(`http://localhost:3000/users?email=${localUser.email}`);
+                    const users = await res.json();
+                    const serverUser = users[0];
+
+                    if (!serverUser) {
+                        alert("Пользователь не найден в базе");
+                        return;
+                    }
+
+                    const userId = serverUser.id;
+                    let liked = serverUser.favourites || [];
+                                
+                    if (liked.includes(recipeId)) {
+                        liked = liked.filter(id => id !== recipeId);
+                    } else {
+                        liked.push(recipeId);
+                    }
+
+                    await api.updateUser(userId, { favourites: liked });                    
+                } catch (error) {
+                    console.error(error);
+                }
+            }
+
+
+
+            likeButton.addEventListener('click', () => {
+                const isLiked = likedRecipes.includes(recId);
+                if (isLiked) {
+                    likedRecipes = likedRecipes.filter(id => id !== recId);
+                } else {
+                    likedRecipes.push(recId);
+                }
+                cu.favourites = likedRecipes;
+                users.push(cu);
+                localStorage.setItem('currentUser', JSON.stringify(cu));
+                localStorage.setItem('users', JSON.stringify(users));
+                updateLikeIcon();
+                toggleLike(recId);
+            });
+            updateLikeIcon();
+        });
+
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIconUse = document.querySelector('#themeIconSvg use');
+        const htmlElement = document.documentElement;
+
+        const applyTheme = (theme) => {
+            htmlElement.setAttribute('data-bs-theme', theme);
+            localStorage.setItem('theme', theme);
+            if (theme === 'dark') {
+                themeIconUse.setAttribute('href', 'images/sprite.svg#icon-sun');
+            } else {
+                themeIconUse.setAttribute('href', 'images/sprite.svg#icon-moon');
+            }
+        };
+
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        applyTheme(savedTheme);
+
+        if (themeToggle) {
+            themeToggle.addEventListener('click', () => {
+                const newTheme = htmlElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+                applyTheme(newTheme);
+            });
+        }
+    </script>
+</body>
+</html>
