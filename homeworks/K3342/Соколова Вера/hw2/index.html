@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="начальная страница сайта">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet">
+    <title>рецептуар</title>
+</head>
+<body>
+    <div class="d-flex align-items-center justify-content-center flex-column mb-3" style="height: 100vh;">
+    <div class="card text-center mb-3" style="width: 25rem; height: 25rem; background-color:darksalmon;">
+        <div class="card-body" style="display: flex; flex-direction: column; align-items: center;  justify-content: center; color: white">
+            <h3 class="card-title">РЕЦЕПТУАР</h3>
+            <p>удобный поиск рецептов</p>
+            <a href="sign_in.html" class="btn btn-primary" style="width:fit-content; color: white; background-color:rgb(244, 103, 56); border: none">вход</a>
+            <p></p>
+            <a href="sign_up.html" class="btn btn-primary;" style="width:fit-content; color: white; background-color:rgb(244, 103, 56); border: none">регистрация</a>
+        </div>
+    </div>
+    </div>
+</body>
+<script>
+    const existingRecipes = [{
+        recId: 'rec1',
+        link: 'beer_soup.html',
+        name: 'пивной суп'
+    }, {
+        recId: 'rec2',
+        link: 'fried_rice.html',
+        name: 'жареный рис'
+    }, {
+        recId: 'rec3',
+        link: 'cake.html',
+        name: 'торт "Карпатка"'
+    }];
+
+    if (!(localStorage.getItem('existingRecipes'))) {
+    localStorage.setItem('existingRecipes', JSON.stringify(existingRecipes));
+    }
+</script>
+</html>
