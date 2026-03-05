@@ -1,0 +1,114 @@
+body{
+    background-color:#e9967a;
+    text-shadow: 1px 1px 2px rgb(0, 0, 0);
+    color: white;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.card {
+    background-color: rgb(235, 145, 115);
+    border: outset rgb(235, 145, 115); 
+    color: white;
+}
+.card-body {
+    background-color: #e9967a;
+}
+.btn {
+    width:fit-content;
+    color: white;
+    background-color:rgb(244, 103, 56);
+    text-shadow: 1px 1px 2px rgb(0, 0, 0);
+    border: none;
+}
+.btn:hover {
+    width:fit-content;
+    color: rgb(244, 103, 56);
+    background-color:white;
+    border: none;
+}
+option:focus {
+    background-color: aqua;;
+}
+.list-group {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+.list-group-item {
+    border: none;
+    background-color: darksalmon;
+    color: white;
+}
+.form-check-input:checked {
+    background-color: rgb(244, 103, 56);
+    border-color: rgb(244, 103, 56);
+}
+.form-select:focus {
+    border-color: rgb(244, 103, 56);
+    box-shadow: 0 0 0 .25rem rgba(244, 103, 56, 0.25);
+}
+.items-list {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+.badge {
+    background-color: rgb(244, 103, 56);
+}
+.nav-tabs .nav-link {
+    color: white;
+}
+.nav-tabs .nav-link.active {
+  color: rgb(244, 103, 56);
+}
+
+body, .card, .navbar, .form-control, .form-select {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+[data-bs-theme="dark"] body {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+[data-bs-theme="dark"] .card {
+    background-color: #4a2c24 !important; 
+}
+[data-bs-theme="dark"] .card-body {
+    background-color: #4a2c24 !important; 
+}
+[data-bs-theme="dark"] .container-fluid {
+    background-color: #121212 !important; 
+}
+[data-bs-theme="dark"] .navbar {
+    background-color: #121212 !important; 
+}
+[data-bs-theme="dark"] .filter-card {
+    background-color: #4a2c24 !important;
+    color: white;
+}
+[data-bs-theme="dark"] .list-group-item {
+    background-color: #4a2c24 !important;
+    color: white;
+}
+[data-bs-theme="dark"] .navbar-brand {
+    background-color: #4a2c24 !important;
+    color: white;
+}
+[data-bs-theme="dark"] #profile-card {
+    background-color: #121212 !important; 
+}
+#themeIcon {
+    pointer-events: none;
+}
+.login-card {
+    background-color: darksalmon !important;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.icon {
+    display: inline-block;
+    width: 1.5rem;
+    height: 1.5rem;
+    stroke: currentColor;
+    fill: none;
+    vertical-align: middle;
+}
